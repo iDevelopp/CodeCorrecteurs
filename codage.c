@@ -44,5 +44,6 @@ unsigned int dist_min(VECTEUR* vects, unsigned int n, unsigned int nb_vect){
 }
 
 uint capacite_decodage(uint d){
+	if (d==0) return 0; //évite le dépassement de l'entier non signé
 	return (d-1)/2;
 }

@@ -1,0 +1,11 @@
+# Bug-finding checks only; style is left to the existing code.
+# signed-bitwise is off: vectors are unsigned char, which C always promotes
+# to int, so the check fires on every correct shift in this code base.
+Checks: >
+  -*,
+  bugprone-*,
+  clang-analyzer-*,
+  -bugprone-easily-swappable-parameters,
+  -bugprone-signed-bitwise,
+  -clang-analyzer-security.insecureAPI.DeprecatedOrUnsafeBufferHandling
+WarningsAsErrors: '*'

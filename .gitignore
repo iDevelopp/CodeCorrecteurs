@@ -1,0 +1,8 @@
+*.o
+*.out
+*.gcda
+*.gcno
+*.gcov
+*.dSYM/
+build/
+.DS_Store
