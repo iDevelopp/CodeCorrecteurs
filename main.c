@@ -75,7 +75,7 @@ int main(void){
 	Tout les syndromes sont à 0 donc il n'y a pas de problème dans l'encodage !
 	d'ailleurs c'est pour ça que e vaut 1.
     */
-    printf("Si tout les syndromes sont à 0 => pas de problème dans l'encodage.");
+    printf("Si tout les syndromes sont à 0 => pas de problème dans l'encodage.\n");
 
     //TEST BRuITAGE
     VECTEUR* vtest_b = (VECTEUR*)calloc(n, sizeof(VECTEUR));
@@ -118,16 +118,17 @@ int main(void){
         printf("Après correction: ");
         affiche_vecteur(corrige(vtest_b[i],H,k,n), n);
         printf("décodé : ");
-        affiche_vecteur(decode(corrige(vtest_b[i],H,k,n),k,n), n);
+        affiche_vecteur(decode(corrige(vtest_b[i],H,k,n),k,n), k);
         printf("\n");
 
     }
     //On remarque que les syndromes indiques des erreurs après bruitage
-    printf("Bits allumés : les syndromes indiquent des erreurs après le bruitage!!");
+    printf("Bits allumés : les syndromes indiquent des erreurs après le bruitage!!\n");
 
 
     free(vtest_b);
     free(G);
+    free(H);
     free(mots_k);
     free(mots_code);
     return 0;

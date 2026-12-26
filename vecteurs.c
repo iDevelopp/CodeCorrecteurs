@@ -5,6 +5,7 @@ int pow2(uint n){
 }
 
 VECTEUR vecteur_vide(uint n){
+	(void)n;
 	VECTEUR vecteur = 0;
     return vecteur;
 }
@@ -22,7 +23,7 @@ VECTEUR vecteur_vide(uint n){
 //little endian (LSB à gauche)
 void affiche_vecteur(VECTEUR v, uint n) {
     printf("(");
-    for (int i = 0; i < n; i++) {
+    for (uint i = 0; i < n; i++) {
         printf("%d", (v >> i) & 1);
         if (i < n - 1) printf(", ");
     }
